@@ -1,3 +1,24 @@
+// Mobile menu functionality
+function toggleMobileMenu() {
+    const sidebar = document.getElementById('sidebar');
+    const overlay = document.querySelector('.mobile-overlay');
+    const menuBtn = document.querySelector('.mobile-menu-btn');
+    
+    sidebar.classList.toggle('mobile-open');
+    overlay.classList.toggle('active');
+    menuBtn.classList.toggle('active');
+}
+
+function closeMobileMenu() {
+    const sidebar = document.getElementById('sidebar');
+    const overlay = document.querySelector('.mobile-overlay');
+    const menuBtn = document.querySelector('.mobile-menu-btn');
+    
+    sidebar.classList.remove('mobile-open');
+    overlay.classList.remove('active');
+    menuBtn.classList.remove('active');
+}
+
 // Navigation functionality
 document.addEventListener('DOMContentLoaded', function() {
     // Set default page
@@ -51,6 +72,9 @@ document.addEventListener('DOMContentLoaded', function() {
             // Update active navigation state
             document.querySelectorAll('.nav-link').forEach(nav => nav.classList.remove('active'));
             this.classList.add('active');
+            
+            // Close mobile menu when navigating
+            closeMobileMenu();
         });
     });
     

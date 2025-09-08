@@ -9,8 +9,18 @@
 </head>
 <body>
     <div class="container">
+        <!-- Mobile Menu Button -->
+        <div class="mobile-menu-btn" onclick="toggleMobileMenu()">
+            <span class="hamburger-line"></span>
+            <span class="hamburger-line"></span>
+            <span class="hamburger-line"></span>
+        </div>
+
+        <!-- Mobile Overlay -->
+        <div class="mobile-overlay" onclick="closeMobileMenu()"></div>
+
         <!-- Left Sidebar -->
-        <nav class="sidebar">
+        <nav class="sidebar" id="sidebar">
             <div class="logo">
                 <h1>MMD Defender</h1>
             </div>
