@@ -3,6 +3,43 @@ document.addEventListener('DOMContentLoaded', function() {
     // Set default page
     showPage('dashboard');
     
+    // Update team readiness percentage with dynamic color
+    const teamReadinessElement = document.querySelector('.readiness-score');
+    if (teamReadinessElement) {
+        const teamReadiness = 74; // Current team readiness percentage
+        teamReadinessElement.textContent = teamReadiness + '%';
+        
+        // Set gradient background based on team readiness level
+        if (teamReadiness >= 70) {
+            // Green gradient for ready team
+            teamReadinessElement.style.background = 'linear-gradient(135deg, #CAD784 0%, #A8D46A 50%, #CAD784 100%)';
+            teamReadinessElement.style.backgroundClip = 'text';
+            teamReadinessElement.style.webkitBackgroundClip = 'text';
+            teamReadinessElement.style.webkitTextFillColor = 'transparent';
+            // Green background tint
+            teamReadinessElement.style.setProperty('--bg-tint', 'rgba(202, 215, 132, 0.1)');
+            teamReadinessElement.style.setProperty('--border-tint', 'rgba(202, 215, 132, 0.2)');
+        } else if (teamReadiness >= 40) {
+            // Yellow gradient for limited readiness
+            teamReadinessElement.style.background = 'linear-gradient(135deg, #C5A945 0%, #FFD700 50%, #C5A945 100%)';
+            teamReadinessElement.style.backgroundClip = 'text';
+            teamReadinessElement.style.webkitBackgroundClip = 'text';
+            teamReadinessElement.style.webkitTextFillColor = 'transparent';
+            // Yellow background tint
+            teamReadinessElement.style.setProperty('--bg-tint', 'rgba(197, 169, 69, 0.1)');
+            teamReadinessElement.style.setProperty('--border-tint', 'rgba(197, 169, 69, 0.2)');
+        } else {
+            // Red gradient for not ready team
+            teamReadinessElement.style.background = 'linear-gradient(135deg, #D35400 0%, #E74C3C 50%, #D35400 100%)';
+            teamReadinessElement.style.backgroundClip = 'text';
+            teamReadinessElement.style.webkitBackgroundClip = 'text';
+            teamReadinessElement.style.webkitTextFillColor = 'transparent';
+            // Red background tint
+            teamReadinessElement.style.setProperty('--bg-tint', 'rgba(211, 84, 0, 0.1)');
+            teamReadinessElement.style.setProperty('--border-tint', 'rgba(211, 84, 0, 0.2)');
+        }
+    }
+    
     // Add click event listeners to navigation links
     const navLinks = document.querySelectorAll('.nav-link[data-page]');
     navLinks.forEach(link => {
@@ -718,31 +755,9 @@ document.addEventListener('DOMContentLoaded', function() {
 
 // Add hover effects for interactive elements
 document.addEventListener('DOMContentLoaded', function() {
-    // Add hover effects to member cards
-    const members = document.querySelectorAll('.member');
-    members.forEach(member => {
-        member.addEventListener('mouseenter', function() {
-            this.style.transform = 'translateY(-2px)';
-            this.style.boxShadow = '0 4px 12px rgba(0,0,0,0.3)';
-        });
-        
-        member.addEventListener('mouseleave', function() {
-            this.style.transform = 'translateY(0)';
-            this.style.boxShadow = 'none';
-        });
-    });
+    // Member cards now use CSS-only hover effects (border color change only)
     
-    // Add hover effects to filter buttons
-    const filterBtns = document.querySelectorAll('.filter-btn');
-    filterBtns.forEach(btn => {
-        btn.addEventListener('mouseenter', function() {
-            this.style.transform = 'scale(1.05)';
-        });
-        
-        btn.addEventListener('mouseleave', function() {
-            this.style.transform = 'scale(1)';
-        });
-    });
+    // Filter buttons now use CSS-only hover effects (border color change only)
 });
 
 // Update current date
