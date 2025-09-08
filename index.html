@@ -18,34 +18,34 @@
             <div class="nav-links">
                 <a href="#dashboard" class="nav-link active" data-page="dashboard">
                     <img src="Icons/mage_dashboard.png" alt="Dashboard" class="nav-icon">
-                    Dashboard
+                    <span data-translate="nav-dashboard">Dashboard</span>
                 </a>
                 <a href="#records" class="nav-link" data-page="records">
                     <img src="Icons/basil_document-outline.png" alt="Records" class="nav-icon">
-                    Records
+                    <span data-translate="nav-records">Records</span>
                 </a>
                 <a href="#connections" class="nav-link" data-page="connections">
                     <img src="Icons/material-symbols_linked-services-outline.png" alt="Connections" class="nav-icon">
-                    Connections
+                    <span data-translate="nav-connections">Connections</span>
                 </a>
                 <a href="#gpt" class="nav-link" data-page="gpt">
                     <img src="Icons/hugeicons_ai-brain-04.png" alt="MMD Defender GPT" class="nav-icon">
-                    MMD Defender GPT
+                    <span data-translate="nav-gpt">MMD Defender GPT</span>
                 </a>
             </div>
             
             <div class="nav-links bottom">
                 <a href="#help" class="nav-link" data-page="help">
                     <img src="Icons/Navbar Icons-1.png" alt="Help" class="nav-icon">
-                    Help
+                    <span data-translate="nav-help">Help</span>
                 </a>
                 <a href="#settings" class="nav-link" data-page="settings">
                     <img src="Icons/Navbar Icons.png" alt="Settings" class="nav-icon">
-                    Settings
+                    <span data-translate="nav-settings">Settings</span>
                 </a>
                 <a href="#logout" class="nav-link">
                     <img src="Icons/prime_sign-out.png" alt="Log out" class="nav-icon">
-                    Log out
+                    <span data-translate="nav-logout">Log out</span>
                 </a>
             </div>
         </nav>
@@ -57,8 +57,8 @@
                 <header class="page-header">
                     <div class="user-info">
                         <h2>Jesper Svensson</h2>
-                        <p class="rank">Sergeant</p>
-                        <p class="date">Thursday, 21-08-2025</p>
+                        <p class="rank" data-translate="sergeant">Sergeant</p>
+                        <p class="date" data-translate="thursday-date">Thursday, 21-08-2025</p>
                     </div>
                     <div class="header-actions">
                         <div class="notification-bell" onclick="toggleNotifications()">
@@ -74,71 +74,90 @@
                 </header>
 
                 <div class="dashboard-content">
-                    <!-- Row 1: Team Readiness and Team Members -->
+                    <!-- Row 1: Team Readiness and Squad Alerts -->
                     <div class="dashboard-top-row">
                         <div class="team-metrics">
-                            <h3>Team Readiness</h3>
+                            <h3 data-translate="team-readiness">Team Readiness</h3>
                             <div class="readiness-score">74%</div>
                             
-                            <h3 class="metrics-title">Team Metrics</h3>
+                            <h3 class="metrics-title" data-translate="team-metrics">Team Metrics</h3>
                             <div class="metric">
-                                <span>Physical operational capability</span>
+                                <span data-translate="physical-capability">Physical operational capability</span>
                                 <div class="progress-bar">
                                     <div class="progress-fill" style="width: 80%; background-color: #CAD784;"></div>
                                 </div>
                                 <span class="percentage">80%</span>
                             </div>
                             <div class="metric">
-                                <span>Team hydration level</span>
+                                <span data-translate="team-hydration">Team hydration level</span>
                                 <div class="progress-bar">
                                     <div class="progress-fill" style="width: 15%; background-color: #D35400;"></div>
                                 </div>
                                 <span class="percentage">15%</span>
                             </div>
                             <div class="metric">
-                                <span>Physical Endurance</span>
+                                <span data-translate="physical-endurance">Physical Endurance</span>
                                 <div class="progress-bar">
                                     <div class="progress-fill" style="width: 87%; background-color: #CAD784;"></div>
                                 </div>
                                 <span class="percentage">87%</span>
                             </div>
                             <div class="metric">
-                                <span>Tactical Coordination</span>
+                                <span data-translate="tactical-coordination">Tactical Coordination</span>
                                 <div class="progress-bar">
                                     <div class="progress-fill" style="width: 54%; background-color: #C5A945;"></div>
                                 </div>
                                 <span class="percentage">54%</span>
                             </div>
                             <div class="metric">
-                                <span>Communication Efficiency</span>
+                                <span data-translate="communication-efficiency">Communication Efficiency</span>
                                 <div class="progress-bar">
                                     <div class="progress-fill" style="width: 98%; background-color: #CAD784;"></div>
                                 </div>
                                 <span class="percentage">98%</span>
                             </div>
                             <div class="metric">
-                                <span>Mental Resilience</span>
+                                <span data-translate="mental-resilience">Mental Resilience</span>
                                 <div class="progress-bar">
                                     <div class="progress-fill" style="width: 24%; background-color: #D35400;"></div>
                                 </div>
                                 <span class="percentage">24%</span>
                         </div>
+                        
+                        <div class="squad-card squad-alerts">
+                            <h3 data-translate="squad-alerts">Squad Alerts</h3>
+                            <div class="alert-list">
+                                <div class="alert-item urgent">
+                                    <div class="alert-indicator urgent"></div>
+                                    <span class="alert-text" data-translate="lindgren-medical">Lindgren needs medical attention</span>
+                                </div>
+                                <div class="alert-item warning">
+                                    <div class="alert-indicator warning"></div>
+                                    <span class="alert-text" data-translate="karlsson-supplies">Karlsson low on medical supplies</span>
+                                </div>
+                                <div class="alert-item info">
+                                    <div class="alert-indicator info"></div>
+                                    <span class="alert-text" data-translate="next-resupply">Next resupply in 2 hours</span>
+                                </div>
+                            </div>
+                        </div>
                     </div>
                     
-                        <div class="team-members">
-                            <h3>Team Members</h3>
-                            <p class="squad-info">Squad: Alpha-7 • Operation: Northwind</p>
+                    <!-- Row 2: Team Members (Full Width) -->
+                    <div class="team-members">
+                            <h3 data-translate="team-members">Team Members</h3>
+                            <p class="squad-info" data-translate="squad-operation">Squad: Alpha-7 • Operation: Northwind</p>
                             
                             <div class="search-container">
                                 <img src="Icons/search.png" alt="Search" class="search-icon">
-                                <input type="text" placeholder="Search team members" class="search-input">
+                                <input type="text" placeholder="Search team members" class="search-input" data-translate="search-members">
                             </div>
                             
                             <div class="filter-buttons">
-                                <button class="filter-btn">Hydration</button>
-                                <button class="filter-btn">Injured</button>
-                                <button class="filter-btn">Pulse</button>
-                                <button class="filter-btn">Ready</button>
+                                <button class="filter-btn" data-translate="hydration">Hydration</button>
+                                <button class="filter-btn" data-translate="injured">Injured</button>
+                                <button class="filter-btn" data-translate="pulse">Pulse</button>
+                                <button class="filter-btn" data-translate="ready">Ready</button>
                             </div>
                             
                             <div class="member-list">
@@ -146,7 +165,7 @@
                                     <div class="member-avatar js">JS</div>
                                     <div class="member-info">
                                         <div class="member-name">J. Svensson Sgt.</div>
-                                        <div class="member-role">Sergeant</div>
+                                        <div class="member-role" data-translate="sergeant">Sergeant</div>
                                     </div>
                                     <div class="member-status">
                                         <span class="status-dot ready"></span>
@@ -159,7 +178,7 @@
                                     <div class="member-avatar mk">MK</div>
                                     <div class="member-info">
                                         <div class="member-name">M. Karlsson Cpl.</div>
-                                        <div class="member-role">Medic</div>
+                                        <div class="member-role" data-translate="medic">Medic</div>
                                     </div>
                                     <div class="member-status">
                                         <span class="status-dot ready"></span>
@@ -172,11 +191,50 @@
                                     <div class="member-avatar al">AL</div>
                                     <div class="member-info">
                                         <div class="member-name">A. Lindgren Pvt.</div>
-                                        <div class="member-role">Rifleman</div>
+                                        <div class="member-role" data-translate="rifleman">Rifleman</div>
+                                    </div>
+                                    <div class="member-status">
+                                        <span class="status-dot urgent"></span>
+                                        <span class="readiness">37%</span>
+                                        <span class="arrow">→</span>
+                                    </div>
+                                </div>
+                                
+                                <div class="member" onclick="showProfile('andersson')">
+                                    <div class="member-avatar sa">SA</div>
+                                    <div class="member-info">
+                                        <div class="member-name">S. Andersson Cpl.</div>
+                                        <div class="member-role" data-translate="engineer">Engineer</div>
+                                    </div>
+                                    <div class="member-status">
+                                        <span class="status-dot ready"></span>
+                                        <span class="readiness">89%</span>
+                                        <span class="arrow">→</span>
+                                    </div>
+                                </div>
+                                
+                                <div class="member" onclick="showProfile('eriksson')">
+                                    <div class="member-avatar me">ME</div>
+                                    <div class="member-info">
+                                        <div class="member-name">M. Eriksson Sgt.</div>
+                                        <div class="member-role" data-translate="sniper">Sniper</div>
+                                    </div>
+                                    <div class="member-status">
+                                        <span class="status-dot urgent"></span>
+                                        <span class="readiness">35%</span>
+                                        <span class="arrow">→</span>
+                                    </div>
+                                </div>
+                                
+                                <div class="member" onclick="showProfile('gustafsson')">
+                                    <div class="member-avatar kg">KG</div>
+                                    <div class="member-info">
+                                        <div class="member-name">K. Gustafsson Pvt.</div>
+                                        <div class="member-role" data-translate="communications">Communications</div>
                                     </div>
                                     <div class="member-status">
                                         <span class="status-dot warning"></span>
-                                        <span class="readiness">37%</span>
+                                        <span class="readiness">68%</span>
                                         <span class="arrow">→</span>
                                     </div>
                                 </div>
@@ -187,86 +245,69 @@
                     <!-- Additional Squad Management Cards -->
                     <div class="additional-cards">
                         <div class="squad-card mission-status">
-                            <h3>Mission Status</h3>
+                            <h3 data-translate="mission-status">Mission Status</h3>
                             <div class="mission-info">
                                 <div class="mission-item">
-                                    <span class="label">Current Mission:</span>
-                                    <span class="value">Operation Northwind</span>
+                                    <span class="label" data-translate="current-mission">Current Mission:</span>
+                                    <span class="value" data-translate="operation-northwind">Operation Northwind</span>
                                 </div>
                                 <div class="mission-item">
-                                    <span class="label">Phase:</span>
-                                    <span class="value ready">Reconnaissance</span>
+                                    <span class="label" data-translate="phase">Phase:</span>
+                                    <span class="value ready" data-translate="reconnaissance">Reconnaissance</span>
                                 </div>
                                 <div class="mission-item">
-                                    <span class="label">Time Remaining:</span>
+                                    <span class="label" data-translate="time-remaining">Time Remaining:</span>
                                     <span class="value">6h 23m</span>
                                 </div>
                                 <div class="mission-item">
-                                    <span class="label">Next Briefing:</span>
+                                    <span class="label" data-translate="next-briefing">Next Briefing:</span>
                                     <span class="value">14:30</span>
                                 </div>
                             </div>
                         </div>
                         
                         <div class="squad-card equipment-status">
-                            <h3>Squad Equipment</h3>
+                            <h3 data-translate="squad-equipment">Squad Equipment</h3>
                             <div class="equipment-metrics">
                                 <div class="equipment-item">
-                                    <span class="label">Weapons Status:</span>
-                                    <span class="value ready">85% Operational</span>
+                                    <span class="label" data-translate="weapons-status">Weapons Status:</span>
+                                    <span class="value ready" data-translate="operational-85">85% Operational</span>
                                 </div>
                                 <div class="equipment-item">
-                                    <span class="label">Communications:</span>
-                                    <span class="value ready">100% Operational</span>
+                                    <span class="label" data-translate="communications">Communications</span>
+                                    <span class="value ready" data-translate="operational-100">100% Operational</span>
                                 </div>
                                 <div class="equipment-item">
-                                    <span class="label">Medical Supplies:</span>
-                                    <span class="value warning">60% Stocked</span>
+                                    <span class="label" data-translate="medical-supplies">Medical Supplies:</span>
+                                    <span class="value warning" data-translate="stocked-60">60% Stocked</span>
                                 </div>
                                 <div class="equipment-item">
-                                    <span class="label">Ammunition:</span>
-                                    <span class="value ready">Full Load</span>
+                                    <span class="label" data-translate="ammunition">Ammunition:</span>
+                                    <span class="value ready" data-translate="full-load">Full Load</span>
                                 </div>
                             </div>
                         </div>
-                        
-                        <div class="squad-card tactical-overview">
-                            <h3>Tactical Overview</h3>
-                            <div class="tactical-info">
-                                <div class="tactical-item">
-                                    <span class="label">Terrain:</span>
-                                    <span class="value">Urban/Suburban</span>
-                                </div>
-                                <div class="tactical-item">
-                                    <span class="label">Weather:</span>
-                                    <span class="value">Clear, 18°C</span>
-                                </div>
-                                <div class="tactical-item">
-                                    <span class="label">Threat Level:</span>
-                                    <span class="value urgent">Medium</span>
-                                </div>
-                                <div class="tactical-item">
-                                    <span class="label">Extraction Point:</span>
-                                    <span class="value">Bravo-3</span>
-                                </div>
+                    </div>
+                    
+                    <!-- Row 3: Tactical Overview (Full Width) -->
+                    <div class="squad-card tactical-overview">
+                        <h3 data-translate="tactical-overview">Tactical Overview</h3>
+                        <div class="tactical-info">
+                            <div class="tactical-item">
+                                <span class="label" data-translate="terrain">Terrain:</span>
+                                <span class="value" data-translate="urban-suburban">Urban/Suburban</span>
                             </div>
-                        </div>
-                        
-                        <div class="squad-card squad-alerts">
-                            <h3>Squad Alerts</h3>
-                            <div class="alert-list">
-                                <div class="alert-item urgent">
-                                    <div class="alert-indicator urgent"></div>
-                                    <span class="alert-text">Lindgren needs medical attention</span>
-                                </div>
-                                <div class="alert-item warning">
-                                    <div class="alert-indicator warning"></div>
-                                    <span class="alert-text">Karlsson low on medical supplies</span>
-                                </div>
-                                <div class="alert-item info">
-                                    <div class="alert-indicator info"></div>
-                                    <span class="alert-text">Next resupply in 2 hours</span>
-                                </div>
+                            <div class="tactical-item">
+                                <span class="label" data-translate="weather">Weather:</span>
+                                <span class="value" data-translate="clear">Clear, 18°C</span>
+                            </div>
+                            <div class="tactical-item">
+                                <span class="label" data-translate="threat-level">Threat Level:</span>
+                                <span class="value urgent" data-translate="moderate">Medium</span>
+                            </div>
+                            <div class="tactical-item">
+                                <span class="label" data-translate="extraction-point">Extraction Point:</span>
+                                <span class="value">Bravo-3</span>
                             </div>
                         </div>
                     </div>
@@ -278,9 +319,9 @@
                 <header class="page-header">
                     <div class="user-info">
                         <h2>Jesper Svensson</h2>
-                        <p class="role">Sergeant</p>
-                        <p class="date">Thursday, 21-08-2025</p>
-                        <button class="back-btn" onclick="showDashboard()">← Back to Dashboard</button>
+                        <p class="role" data-translate="sergeant">Sergeant</p>
+                        <p class="date" data-translate="thursday-date">Thursday, 21-08-2025</p>
+                        <button class="back-btn" onclick="showDashboard()" data-translate="back-to-dashboard">← Back to Dashboard</button>
                     </div>
                     <div class="header-actions">
                         <div class="notification-bell" onclick="toggleNotifications()">
@@ -298,47 +339,47 @@
                 <div class="profile-content">
                     <!-- Row 1: Mission Readiness and Medical & Physical -->
                     <div class="profile-card mission-readiness-card">
-                        <h3>Personal Mission Readiness</h3>
+                        <h3 data-translate="personal-mission-readiness">Personal Mission Readiness</h3>
                         <div class="readiness-score large">87%</div>
-                        <h4>Personal Metrics</h4>
+                        <h4 data-translate="personal-metrics">Personal Metrics</h4>
                         <div class="personal-metrics">
                             <div class="metric">
-                                <span>Physical Fitness</span>
+                                <span data-translate="physical-fitness">Physical Fitness</span>
                                 <div class="progress-bar">
                                     <div class="progress-fill" style="width: 25%; background-color: #D35400;"></div>
                                 </div>
                                 <span class="percentage">25%</span>
                             </div>
                             <div class="metric">
-                                <span>Mental Alertness</span>
+                                <span data-translate="mental-alertness">Mental Alertness</span>
                                 <div class="progress-bar">
                                     <div class="progress-fill" style="width: 45%; background-color: #C5A945;"></div>
                                 </div>
                                 <span class="percentage">45%</span>
                             </div>
                             <div class="metric">
-                                <span>Equipment Status</span>
+                                <span data-translate="equipment-status">Equipment Status</span>
                                 <div class="progress-bar">
                                     <div class="progress-fill" style="width: 60%; background-color: #C5A945;"></div>
                                 </div>
                                 <span class="percentage">60%</span>
                             </div>
                             <div class="metric">
-                                <span>Training Completion</span>
+                                <span data-translate="training-completion">Training Completion</span>
                                 <div class="progress-bar">
                                     <div class="progress-fill" style="width: 35%; background-color: #C5A945;"></div>
                                 </div>
                                 <span class="percentage">35%</span>
                             </div>
                             <div class="metric">
-                                <span>Team Coordination</span>
+                                <span data-translate="team-coordination">Team Coordination</span>
                                 <div class="progress-bar">
                                     <div class="progress-fill" style="width: 40%; background-color: #C5A945;"></div>
                                 </div>
                                 <span class="percentage">40%</span>
                             </div>
                             <div class="metric">
-                                <span>Mission Knowledge</span>
+                                <span data-translate="mission-knowledge">Mission Knowledge</span>
                                 <div class="progress-bar">
                                     <div class="progress-fill" style="width: 55%; background-color: #C5A945;"></div>
                                 </div>
@@ -348,100 +389,120 @@
                     </div>
                     
                     <div class="profile-card medical-physical-card">
-                        <h3>Medical & Physical</h3>
+                        <h3 data-translate="medical-physical">Medical & Physical</h3>
                         <div class="detail-item">
-                            <span class="label">Blood Type:</span>
-                            <span class="value">O+</span>
+                            <span class="label" data-translate="blood-type">Blood Type:</span>
+                            <span class="value" data-translate="blood-type-o-plus">O+</span>
                         </div>
                         <div class="detail-item">
-                            <span class="label">Allergies:</span>
-                            <span class="value">None</span>
+                            <span class="label" data-translate="allergies">Allergies:</span>
+                            <span class="value" data-translate="none">None</span>
                         </div>
                         <div class="detail-item">
-                            <span class="label">Last Medical:</span>
-                            <span class="value">1 week ago</span>
+                            <span class="label" data-translate="last-medical">Last Medical:</span>
+                            <span class="value" data-translate="1-week-ago">1 week ago</span>
                         </div>
                         <div class="detail-item">
-                            <span class="label">Fitness Score:</span>
+                            <span class="label" data-translate="fitness-score">Fitness Score:</span>
                             <span class="value">85/100</span>
                         </div>
                         <div class="detail-item">
-                            <span class="label">Rest Status:</span>
-                            <span class="value ready">Well Rested</span>
+                            <span class="label" data-translate="rest-status">Rest Status:</span>
+                            <span class="value ready" data-translate="well-rested">Well Rested</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="label" data-translate="heart-rate">Resting HR:</span>
+                            <span class="value">65 bpm</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="label" data-translate="blood-pressure">Blood Pressure:</span>
+                            <span class="value">120/80</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="label" data-translate="hydration">Hydration</span>
+                            <span class="value">Optimal</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="label" data-translate="sleep-hours">Sleep (24h):</span>
+                            <span class="value">7.5h</span>
+                        </div>
+                        <div class="detail-item">
+                            <span class="label" data-translate="stress-level">Stress Level:</span>
+                            <span class="value">Low</span>
                         </div>
                     </div>
                     
                     <!-- Row 2: Operational Details and Tactical Readiness -->
                     <div class="profile-card operational-details-card">
-                        <h3>Operational Details</h3>
+                        <h3 data-translate="operational-details">Operational Details</h3>
                         <div class="detail-item">
-                            <span class="label">Rank:</span>
+                            <span class="label" data-translate="rank">Rank:</span>
                             <span class="value">Sergeant</span>
                         </div>
                         <div class="detail-item">
-                            <span class="label">Status:</span>
-                            <span class="value ready">Ready</span>
+                            <span class="label" data-translate="status">Status:</span>
+                            <span class="value ready" data-translate="ready">Ready</span>
                         </div>
                         <div class="detail-item">
-                            <span class="label">Last Assessment:</span>
-                            <span class="value">2 hours ago</span>
+                            <span class="label" data-translate="last-assessment">Last Assessment:</span>
+                            <span class="value" data-translate="2-hours-ago">2 hours ago</span>
                         </div>
                         <div class="detail-item">
-                            <span class="label">Next Training:</span>
-                            <span class="value">Tomorrow, 09:00</span>
+                            <span class="label" data-translate="next-training">Next Training:</span>
+                            <span class="value" data-translate="tomorrow-09-00">Tomorrow, 09:00</span>
                         </div>
                         <div class="detail-item">
-                            <span class="label">Equipment Check:</span>
-                            <span class="value urgent">Required</span>
+                            <span class="label" data-translate="equipment-check-label">Equipment Check:</span>
+                            <span class="value urgent" data-translate="required">Required</span>
                         </div>
                     </div>
                     
                     <div class="profile-card tactical-readiness-card">
-                        <h3>Tactical Readiness</h3>
+                        <h3 data-translate="tactical-readiness">Tactical Readiness</h3>
                         <div class="detail-item">
-                            <span class="label">Weapon Proficiency:</span>
-                            <span class="value ready">Expert</span>
+                            <span class="label" data-translate="weapon-proficiency">Weapon Proficiency:</span>
+                            <span class="value ready" data-translate="expert">Expert</span>
                         </div>
                         <div class="detail-item">
-                            <span class="label">Combat Experience:</span>
-                            <span class="value">8 years</span>
+                            <span class="label" data-translate="combat-experience">Combat Experience:</span>
+                            <span class="value" data-translate="8-years">8 years</span>
                         </div>
                         <div class="detail-item">
-                            <span class="label">Specialization:</span>
-                            <span class="value">Urban Warfare</span>
+                            <span class="label" data-translate="specialization">Specialization:</span>
+                            <span class="value" data-translate="urban-warfare">Urban Warfare</span>
                         </div>
                         <div class="detail-item">
-                            <span class="label">Last Mission:</span>
-                            <span class="value">Operation Shield 3 days ago</span>
+                            <span class="label" data-translate="last-mission">Last Mission:</span>
+                            <span class="value" data-translate="operation-shield-3-days">Operation Shield 3 days ago</span>
                         </div>
                         <div class="detail-item">
-                            <span class="label">Clearance Level:</span>
-                            <span class="value">Top Secret</span>
+                            <span class="label" data-translate="clearance-level">Clearance Level:</span>
+                            <span class="value" data-translate="top-secret">Top Secret</span>
                         </div>
                     </div>
                     
                     <!-- Row 3: Equipment & Logistics (full width) -->
                     <div class="profile-card equipment-logistics-card">
-                        <h3>Equipment & Logistics</h3>
+                        <h3 data-translate="equipment-logistics">Equipment & Logistics</h3>
                         <div class="detail-item">
-                            <span class="label">Primary Weapon:</span>
-                            <span class="value">AK5C - 95%</span>
+                            <span class="label" data-translate="primary-weapon">Primary Weapon:</span>
+                            <span class="value" data-translate="ak5c-95">AK5C - 95%</span>
                         </div>
                         <div class="detail-item">
-                            <span class="label">Secondary Weapon:</span>
-                            <span class="value">Pistol 88 - 100%</span>
+                            <span class="label" data-translate="secondary-weapon">Secondary Weapon:</span>
+                            <span class="value" data-translate="pistol-88-100">Pistol 88 - 100%</span>
                         </div>
                         <div class="detail-item">
-                            <span class="label">Body Armor:</span>
-                            <span class="value urgent">Needs Repair</span>
+                            <span class="label" data-translate="body-armor">Body Armor:</span>
+                            <span class="value urgent" data-translate="needs-repair">Needs Repair</span>
                         </div>
                         <div class="detail-item">
-                            <span class="label">Communications:</span>
-                            <span class="value ready">Operational</span>
+                            <span class="label" data-translate="communications">Communications</span>
+                            <span class="value ready" data-translate="operational">Operational</span>
                         </div>
                         <div class="detail-item">
-                            <span class="label">Ammunition:</span>
-                            <span class="value">Full Load</span>
+                            <span class="label" data-translate="ammunition">Ammunition:</span>
+                            <span class="value" data-translate="full-load">Full Load</span>
                         </div>
                     </div>
                 </div>
@@ -451,8 +512,8 @@
             <div id="gpt" class="page">
                 <header class="page-header">
                     <div class="user-info">
-                        <h2>MMD Defender GPT</h2>
-                        <p class="subtitle">AI-Powered Defense & Mission Support</p>
+                        <h2 data-translate="gpt-title">MMD Defender GPT</h2>
+                        <p class="subtitle" data-translate="gpt-subtitle">AI-Powered Defense & Mission Support</p>
                     </div>
                     <div class="header-actions">
                         <div class="notification-bell" onclick="toggleNotifications()">
@@ -475,25 +536,25 @@
                             </div>
                             <div class="message-info">
                                 <span class="message-author">MMD Defender GPT</span>
-                                <span class="message-time">Just now</span>
+                                <span class="message-time" data-translate="just-now">Just now</span>
                             </div>
                         </div>
                         <div class="message-content">
-                            <p>Hello! I'm MMD Defender GPT, your AI-powered defense and mission support assistant. I can help you with:</p>
+                            <p data-translate="gpt-welcome">Hello! I'm MMD Defender GPT, your AI-powered defense and mission support assistant. I can help you with:</p>
                             <ul>
-                                <li>Defense assessments and recommendations</li>
-                                <li>Mission planning and coordination</li>
-                                <li>Training guidance and best practices</li>
-                                <li>Equipment and logistics support</li>
-                                <li>Emergency response protocols</li>
+                                <li data-translate="defense-assessments">Defense assessments and recommendations</li>
+                                <li data-translate="mission-planning">Mission planning and coordination</li>
+                                <li data-translate="training-guidance">Training guidance and best practices</li>
+                                <li data-translate="equipment-support">Equipment and logistics support</li>
+                                <li data-translate="emergency-protocols">Emergency response protocols</li>
                             </ul>
-                            <p>How can I assist you today?</p>
+                            <p data-translate="how-can-assist">How can I assist you today?</p>
                         </div>
                     </div>
                 </div>
 
                 <div class="chat-input-container">
-                    <input type="text" placeholder="Type your message here..." class="chat-input">
+                    <input type="text" placeholder="Type your message here..." class="chat-input" data-translate="ask-question">
                     <button class="send-button">
                         <span class="send-arrow">→</span>
                     </button>
@@ -504,8 +565,8 @@
             <div id="records" class="page">
                 <header class="page-header">
                     <div class="user-info">
-                        <h2>Records</h2>
-                        <p class="subtitle">Mission and Training Documentation</p>
+                        <h2 data-translate="records-title">Records</h2>
+                        <p class="subtitle" data-translate="records-subtitle">Mission and Training Documentation</p>
                     </div>
                     <div class="header-actions">
                         <div class="notification-bell" onclick="toggleNotifications()">
@@ -523,16 +584,16 @@
                     <!-- Records Menu -->
                     <div class="records-menu">
                         <div class="records-menu-tabs">
-                            <button class="menu-tab active" data-tab="records">Records</button>
-                            <button class="menu-tab" data-tab="lab-data">Lab Data</button>
-                            <button class="menu-tab" data-tab="images">Images</button>
-                            <button class="menu-tab" data-tab="vaccination">Vaccination</button>
+                            <button class="menu-tab active" data-tab="records" data-translate="records-tab">Records</button>
+                            <button class="menu-tab" data-tab="lab-data" data-translate="lab-data-tab">Lab Data</button>
+                            <button class="menu-tab" data-tab="images" data-translate="images-tab">Images</button>
+                            <button class="menu-tab" data-tab="vaccination" data-translate="vaccination-tab">Vaccination</button>
                         </div>
                         
                         <!-- Search Bar -->
                         <div class="records-search-container">
                             <img src="Icons/search.png" alt="Search" class="search-icon">
-                            <input type="text" placeholder="Search records, documents, and data..." class="records-search-input">
+                            <input type="text" placeholder="Search records, documents, and data..." class="records-search-input" data-translate="search-records">
                         </div>
                     </div>
                     
@@ -540,17 +601,17 @@
                     <div class="records-tab-content active" id="records-tab">
                         <div class="records-grid">
                             <div class="record-card">
-                                <h3>Mission Reports</h3>
+                                <h3 data-translate="mission-reports">Mission Reports</h3>
                                 <div class="record-list">
                                     <div class="record-item">
-                                        <span class="record-title">Operation Northwind - Final Report</span>
+                                        <span class="record-title" data-translate="operation-northwind-report">Operation Northwind - Final Report</span>
                                         <span class="record-date">2025-08-20</span>
-                                        <span class="record-status completed">Completed</span>
+                                        <span class="record-status completed" data-translate="completed">Completed</span>
                                     </div>
                                     <div class="record-item">
-                                        <span class="record-title">Operation Shield - Debrief</span>
+                                        <span class="record-title" data-translate="operation-shield-debrief">Operation Shield - Debrief</span>
                                         <span class="record-date">2025-08-17</span>
-                                        <span class="record-status completed">Completed</span>
+                                        <span class="record-status completed" data-translate="completed">Completed</span>
                                     </div>
                                     <div class="record-item">
                                         <span class="record-title">Training Exercise Alpha</span>
@@ -564,14 +625,14 @@
                                 <h3>Training Records</h3>
                                 <div class="record-list">
                                     <div class="record-item">
-                                        <span class="record-title">Urban Warfare Certification</span>
+                                        <span class="record-title" data-translate="urban-warfare-certification">Urban Warfare Certification</span>
                                         <span class="record-date">2025-08-10</span>
-                                        <span class="record-status completed">Certified</span>
+                                        <span class="record-status completed" data-translate="certified">Certified</span>
                                     </div>
                                     <div class="record-item">
-                                        <span class="record-title">First Aid Advanced</span>
+                                        <span class="record-title" data-translate="first-aid-advanced">First Aid Advanced</span>
                                         <span class="record-date">2025-07-28</span>
-                                        <span class="record-status completed">Certified</span>
+                                        <span class="record-status completed" data-translate="certified">Certified</span>
                                     </div>
                                     <div class="record-item">
                                         <span class="record-title">Weapons Proficiency Test</span>
@@ -587,20 +648,20 @@
                     <div class="records-tab-content" id="lab-data-tab">
                         <div class="lab-data-grid">
                             <div class="lab-card">
-                                <h3>Blood Work</h3>
+                                <h3 data-translate="blood-work">Blood Work</h3>
                                 <div class="lab-results">
                                     <div class="lab-item">
-                                        <span class="lab-label">Hemoglobin</span>
+                                        <span class="lab-label" data-translate="hemoglobin">Hemoglobin</span>
                                         <span class="lab-value normal">14.2 g/dL</span>
                                         <span class="lab-range">Normal: 13.8-17.2</span>
                                     </div>
                                     <div class="lab-item">
-                                        <span class="lab-label">White Blood Cells</span>
+                                        <span class="lab-label" data-translate="white-blood-cells">White Blood Cells</span>
                                         <span class="lab-value normal">7.2 K/μL</span>
                                         <span class="lab-range">Normal: 4.5-11.0</span>
                                     </div>
                                     <div class="lab-item">
-                                        <span class="lab-label">Cholesterol</span>
+                                        <span class="lab-label" data-translate="cholesterol">Cholesterol</span>
                                         <span class="lab-value warning">185 mg/dL</span>
                                         <span class="lab-range">Borderline: 180-199</span>
                                     </div>
@@ -638,7 +699,7 @@
                             <div class="image-card">
                                 <div class="image-placeholder">
                                     <span class="image-icon">📷</span>
-                                    <span class="image-text">X-Ray - Chest</span>
+                                    <span class="image-text" data-translate="x-ray-chest">X-Ray - Chest</span>
                                 </div>
                                 <div class="image-info">
                                     <span class="image-title">Chest X-Ray</span>
@@ -688,17 +749,17 @@
                                 <h3>Required Vaccinations</h3>
                                 <div class="vaccination-list">
                                     <div class="vaccination-item">
-                                        <span class="vaccine-name">Tetanus</span>
+                                        <span class="vaccine-name" data-translate="tetanus">Tetanus</span>
                                         <span class="vaccine-date">2025-03-15</span>
                                         <span class="vaccine-status current">Current</span>
                                     </div>
                                     <div class="vaccination-item">
-                                        <span class="vaccine-name">Hepatitis A & B</span>
+                                        <span class="vaccine-name" data-translate="hepatitis-b">Hepatitis A & B</span>
                                         <span class="vaccine-date">2024-11-20</span>
                                         <span class="vaccine-status current">Current</span>
                                     </div>
                                     <div class="vaccination-item">
-                                        <span class="vaccine-name">Meningococcal</span>
+                                        <span class="vaccine-name" data-translate="meningococcal">Meningococcal</span>
                                         <span class="vaccine-date">2024-09-10</span>
                                         <span class="vaccine-status current">Current</span>
                                     </div>
@@ -731,23 +792,23 @@
                     <!-- Health Data Summary -->
                     <div class="health-data-summary">
                         <div class="summary-card">
-                            <h3>Health Data Overview</h3>
+                            <h3 data-translate="health-overview">Health Data Overview</h3>
                             <div class="summary-stats">
                                 <div class="stat-item">
                                     <span class="stat-number">24</span>
-                                    <span class="stat-label">Total Records</span>
+                                    <span class="stat-label" data-translate="total-records">Total Records</span>
                                 </div>
                                 <div class="stat-item">
                                     <span class="stat-number">8</span>
-                                    <span class="stat-label">Lab Results</span>
+                                    <span class="stat-label" data-translate="lab-results">Lab Results</span>
                                 </div>
                                 <div class="stat-item">
                                     <span class="stat-number">6</span>
-                                    <span class="stat-label">Vaccinations</span>
+                                    <span class="stat-label" data-translate="vaccinations">Vaccinations</span>
                                 </div>
                                 <div class="stat-item">
                                     <span class="stat-number">4</span>
-                                    <span class="stat-label">Medical Images</span>
+                                    <span class="stat-label" data-translate="medical-images">Medical Images</span>
                                 </div>
                             </div>
                         </div>
@@ -759,8 +820,8 @@
             <div id="connections" class="page">
                 <header class="page-header">
                     <div class="user-info">
-                        <h2>Connections</h2>
-                        <p class="subtitle">Connected Health & Fitness Devices</p>
+                        <h2 data-translate="connections-title">Connections</h2>
+                        <p class="subtitle" data-translate="connections-subtitle">Connected Health & Fitness Devices</p>
                     </div>
                     <div class="header-actions">
                         <div class="notification-bell" onclick="toggleNotifications()">
@@ -785,9 +846,9 @@
                                 </svg>
                             </div>
                             <div class="health-info">
-                                <h3>Apple Health Integration</h3>
-                                <p class="health-status">Connected • Last Sync: 2 minutes ago</p>
-                                <p class="health-description">Central hub for all connected device data</p>
+                                <h3 data-translate="apple-health-integration">Apple Health Integration</h3>
+                                <p class="health-status"><span data-translate="connected">Connected</span> • <span data-translate="last-sync">Last Sync:</span> 2 <span data-translate="minutes-ago">minutes ago</span></p>
+                                <p class="health-description" data-translate="central-hub">Central hub for all connected device data</p>
                             </div>
                             <div class="sync-status">
                                 <span class="sync-indicator active"></span>
@@ -803,22 +864,22 @@
                             <div class="device-header">
                                 <div class="device-icon">⌚</div>
                                 <div class="device-info">
-                                    <h4>Apple Watch Series 9</h4>
-                                    <p class="device-status">Connected • 87% Battery</p>
+                                    <h4 data-translate="apple-watch">Apple Watch Series 9</h4>
+                                    <p class="device-status"><span data-translate="connected">Connected</span> • 87% Battery</p>
                                 </div>
                                 <div class="connection-status connected"></div>
                             </div>
                             <div class="device-metrics">
                                 <div class="metric-item">
-                                    <span class="metric-label">Heart Rate</span>
+                                    <span class="metric-label" data-translate="heart-rate">Heart Rate</span>
                                     <span class="metric-value">72 BPM</span>
                                 </div>
                                 <div class="metric-item">
-                                    <span class="metric-label">Steps Today</span>
+                                    <span class="metric-label" data-translate="steps">Steps Today</span>
                                     <span class="metric-value">8,432</span>
                                 </div>
                                 <div class="metric-item">
-                                    <span class="metric-label">Active Calories</span>
+                                    <span class="metric-label" data-translate="calories">Active Calories</span>
                                     <span class="metric-value">487</span>
                                 </div>
                                 <div class="metric-item">
@@ -839,18 +900,18 @@
                             <div class="device-header">
                                 <div class="device-icon">💍</div>
                                 <div class="device-info">
-                                    <h4>Oura Ring Gen 3</h4>
-                                    <p class="device-status">Connected • 65% Battery</p>
+                                    <h4 data-translate="oura-ring">Oura Ring Gen 3</h4>
+                                    <p class="device-status"><span data-translate="connected">Connected</span> • 65% Battery</p>
                                 </div>
                                 <div class="connection-status connected"></div>
                             </div>
                             <div class="device-metrics">
                                 <div class="metric-item">
-                                    <span class="metric-label">Sleep Score</span>
+                                    <span class="metric-label" data-translate="sleep-quality">Sleep Score</span>
                                     <span class="metric-value">87/100</span>
                                 </div>
                                 <div class="metric-item">
-                                    <span class="metric-label">Recovery</span>
+                                    <span class="metric-label" data-translate="recovery">Recovery</span>
                                     <span class="metric-value">85%</span>
                                 </div>
                                 <div class="metric-item">
@@ -875,18 +936,18 @@
                             <div class="device-header">
                                 <div class="device-icon">🩺</div>
                                 <div class="device-info">
-                                    <h4>Omron Blood Pressure Monitor</h4>
-                                    <p class="device-status">Connected • Last Reading: 1 hour ago</p>
+                                    <h4 data-translate="omron">Omron Blood Pressure Monitor</h4>
+                                    <p class="device-status"><span data-translate="connected">Connected</span> • Last Reading: 1 hour ago</p>
                                 </div>
                                 <div class="connection-status connected"></div>
                             </div>
                             <div class="device-metrics">
                                 <div class="metric-item">
-                                    <span class="metric-label">Systolic</span>
+                                    <span class="metric-label" data-translate="systolic">Systolic</span>
                                     <span class="metric-value">118 mmHg</span>
                                 </div>
                                 <div class="metric-item">
-                                    <span class="metric-label">Diastolic</span>
+                                    <span class="metric-label" data-translate="diastolic">Diastolic</span>
                                     <span class="metric-value">76 mmHg</span>
                                 </div>
                                 <div class="metric-item">
@@ -911,18 +972,18 @@
                             <div class="device-header">
                                 <div class="device-icon">⚖️</div>
                                 <div class="device-info">
-                                    <h4>Withings Body+ Scale</h4>
-                                    <p class="device-status">Connected • Last Sync: 3 hours ago</p>
+                                    <h4 data-translate="withings">Withings Body+ Scale</h4>
+                                    <p class="device-status"><span data-translate="connected">Connected</span> • <span data-translate="last-sync">Last Sync:</span> 3 <span data-translate="hours-ago">hours ago</span></p>
                                 </div>
                                 <div class="connection-status connected"></div>
                             </div>
                             <div class="device-metrics">
                                 <div class="metric-item">
-                                    <span class="metric-label">Weight</span>
+                                    <span class="metric-label" data-translate="weight">Weight</span>
                                     <span class="metric-value">78.2 kg</span>
                                 </div>
                                 <div class="metric-item">
-                                    <span class="metric-label">Body Fat</span>
+                                    <span class="metric-label" data-translate="body-fat">Body Fat</span>
                                     <span class="metric-value">12.4%</span>
                                 </div>
                                 <div class="metric-item">
@@ -946,19 +1007,19 @@
                     <!-- Data Summary -->
                     <div class="data-summary">
                         <div class="summary-card">
-                            <h3>Health Data Overview</h3>
+                            <h3 data-translate="health-overview">Health Data Overview</h3>
                             <div class="summary-stats">
                                 <div class="stat-item">
                                     <span class="stat-number">4</span>
-                                    <span class="stat-label">Connected Devices</span>
+                                    <span class="stat-label" data-translate="connected-devices">Connected Devices</span>
                                 </div>
                                 <div class="stat-item">
                                     <span class="stat-number">24/7</span>
-                                    <span class="stat-label">Monitoring</span>
+                                    <span class="stat-label" data-translate="monitoring">Monitoring</span>
                                 </div>
                                 <div class="stat-item">
                                     <span class="stat-number">Real-time</span>
-                                    <span class="stat-label">Data Sync</span>
+                                    <span class="stat-label" data-translate="data-sync">Data Sync</span>
                                 </div>
                             </div>
                         </div>
@@ -970,8 +1031,8 @@
             <div id="settings" class="page">
                 <header class="page-header">
                     <div class="user-info">
-                        <h2>Settings</h2>
-                        <p class="subtitle">System Configuration & Preferences</p>
+                        <h2 data-translate="settings-title">Settings</h2>
+                        <p class="subtitle" data-translate="settings-subtitle">System Configuration & Preferences</p>
                     </div>
                     <div class="header-actions">
                         <div class="notification-bell" onclick="toggleNotifications()">
@@ -989,33 +1050,31 @@
                 <div class="settings-content">
                     <!-- General Settings -->
                     <div class="settings-section">
-                        <h3>General Settings</h3>
+                        <h3 data-translate="general">General Settings</h3>
                         <div class="settings-grid">
                             <div class="setting-card">
                                 <div class="setting-header">
-                                    <h4>System Theme</h4>
-                                    <p class="setting-description">Choose your preferred interface theme</p>
+                                    <h4 data-translate="system-theme">System Theme</h4>
+                                    <p class="setting-description" data-translate="choose-theme">Choose your preferred interface theme</p>
                                 </div>
                                 <div class="setting-control">
                                     <select class="setting-select">
-                                        <option value="dark">Dark Mode</option>
-                                        <option value="light">Light Mode</option>
-                                        <option value="auto">Auto (System)</option>
+                                        <option value="dark" data-translate="dark-mode">Dark Mode</option>
+                                        <option value="light" data-translate="light-mode">Light Mode</option>
+                                        <option value="auto" data-translate="auto-mode">Auto (System)</option>
                                     </select>
                                 </div>
                             </div>
                             
                             <div class="setting-card">
                                 <div class="setting-header">
-                                    <h4>Language</h4>
-                                    <p class="setting-description">Select your preferred language</p>
+                                    <h4 data-translate="language">Language</h4>
+                                    <p class="setting-description" data-translate="language-desc">Select your preferred language</p>
                                 </div>
                                 <div class="setting-control">
-                                    <select class="setting-select">
-                                        <option value="en">English</option>
-                                        <option value="sv">Swedish</option>
-                                        <option value="no">Norwegian</option>
-                                        <option value="da">Danish</option>
+                                    <select class="setting-select" id="settings-language">
+                                        <option value="en" data-translate="english">English</option>
+                                        <option value="sv" data-translate="swedish">Swedish</option>
                                     </select>
                                 </div>
                             </div>
@@ -1035,8 +1094,8 @@
                             
                             <div class="setting-card">
                                 <div class="setting-header">
-                                    <h4>Notifications</h4>
-                                    <p class="setting-description">Enable system notifications</p>
+                                    <h4 data-translate="notifications">Notifications</h4>
+                                    <p class="setting-description" data-translate="notification-settings">Enable system notifications</p>
                                 </div>
                                 <div class="setting-control">
                                     <div class="toggle-switch">
@@ -1050,28 +1109,28 @@
                     
                     <!-- Security Settings -->
                     <div class="settings-section">
-                        <h3>Security & Privacy</h3>
+                        <h3 data-translate="security">Security & Privacy</h3>
                         <div class="settings-grid">
                             <div class="setting-card">
                                 <div class="setting-header">
-                                    <h4>Session Timeout</h4>
-                                    <p class="setting-description">Automatically log out after inactivity</p>
+                                    <h4 data-translate="session-timeout">Session Timeout</h4>
+                                    <p class="setting-description" data-translate="auto-logout">Automatically log out after inactivity</p>
                                 </div>
                                 <div class="setting-control">
                                     <select class="setting-select">
-                                        <option value="15">15 minutes</option>
-                                        <option value="30" selected>30 minutes</option>
-                                        <option value="60">1 hour</option>
-                                        <option value="120">2 hours</option>
-                                        <option value="0">Never</option>
+                                        <option value="15" data-translate="15-minutes">15 minutes</option>
+                                        <option value="30" selected data-translate="30-minutes">30 minutes</option>
+                                        <option value="60" data-translate="1-hour">1 hour</option>
+                                        <option value="120" data-translate="2-hours">2 hours</option>
+                                        <option value="0" data-translate="never">Never</option>
                                     </select>
                                 </div>
                             </div>
                             
                             <div class="setting-card">
                                 <div class="setting-header">
-                                    <h4>Two-Factor Authentication</h4>
-                                    <p class="setting-description">Add an extra layer of security</p>
+                                    <h4 data-translate="two-factor">Two-Factor Authentication</h4>
+                                    <p class="setting-description" data-translate="extra-security">Add an extra layer of security</p>
                                 </div>
                                 <div class="setting-control">
                                     <div class="toggle-switch">
@@ -1258,11 +1317,11 @@
                             
                             <div class="setting-card">
                                 <div class="setting-header">
-                                    <h4>System Status</h4>
-                                    <p class="setting-description">Overall system health</p>
+                                    <h4 data-translate="system-status">System Status</h4>
+                                    <p class="setting-description" data-translate="overall-health">Overall system health</p>
                                 </div>
                                 <div class="setting-control">
-                                    <span class="status-text">Good</span>
+                                    <span class="status-text" data-translate="good">Good</span>
                                 </div>
                             </div>
                             
@@ -1280,9 +1339,9 @@
                     
                     <!-- Action Buttons -->
                     <div class="settings-actions">
-                        <button class="action-btn primary">Save Changes</button>
-                        <button class="action-btn secondary">Reset to Defaults</button>
-                        <button class="action-btn danger">Clear All Data</button>
+                        <button class="action-btn primary" onclick="saveSettings()" data-translate="save-changes">Save Changes</button>
+                        <button class="action-btn secondary" data-translate="reset-defaults">Reset to Defaults</button>
+                        <button class="action-btn danger" data-translate="clear-all-data">Clear All Data</button>
                     </div>
                 </div>
             </div>
@@ -1291,8 +1350,8 @@
             <div id="help" class="page">
                 <header class="page-header">
                     <div class="user-info">
-                        <h2>Help & Support</h2>
-                        <p class="subtitle">Get assistance with MMD Defender</p>
+                        <h2 data-translate="help-title">Help & Support</h2>
+                        <p class="subtitle" data-translate="help-subtitle">Get assistance with MMD Defender</p>
                     </div>
                     <div class="header-actions">
                         <div class="notification-bell" onclick="toggleNotifications()">
@@ -1340,11 +1399,11 @@
                     
                     <!-- FAQ Section -->
                     <div class="help-section">
-                        <h3>Frequently Asked Questions</h3>
+                        <h3 data-translate="frequently-asked">Frequently Asked Questions</h3>
                         <div class="faq-container">
                             <div class="faq-item">
                                 <div class="faq-question">
-                                    <h4>How do I add new team members to the squad?</h4>
+                                    <h4 data-translate="add-team-members">How do I add new team members to the squad?</h4>
                                     <span class="faq-toggle">+</span>
                                 </div>
                                 <div class="faq-answer">
@@ -1446,12 +1505,12 @@
                     
                     <!-- Support Section -->
                     <div class="help-section">
-                        <h3>Contact Support</h3>
+                        <h3 data-translate="contact-support">Contact Support</h3>
                         <div class="support-grid">
                             <div class="support-card">
                                 <div class="support-icon">📧</div>
-                                <h4>Email Support</h4>
-                                <p>Get help via email from our technical support team</p>
+                                <h4 data-translate="email-support">Email Support</h4>
+                                <p data-translate="email-help">Get help via email from our technical support team</p>
                                 <a href="mailto:support@mymedicaldata.se" class="support-link">support@mymedicaldata.se</a>
                             </div>
                             
@@ -1480,26 +1539,26 @@
                     
                     <!-- System Status -->
                     <div class="help-section">
-                        <h3>System Status</h3>
+                        <h3 data-translate="system-status">System Status</h3>
                         <div class="status-grid">
                             <div class="status-item">
-                                <span class="status-label">MMD Defender API</span>
-                                <span class="status-text">Good</span>
+                                <span class="status-label" data-translate="mmd-api">MMD Defender API</span>
+                                <span class="status-text" data-translate="good">Good</span>
                             </div>
                             
                             <div class="status-item">
-                                <span class="status-label">Apple Health Sync</span>
-                                <span class="status-text">Good</span>
+                                <span class="status-label" data-translate="apple-health-sync">Apple Health Sync</span>
+                                <span class="status-text" data-translate="good">Good</span>
                             </div>
                             
                             <div class="status-item">
-                                <span class="status-label">Data Storage</span>
-                                <span class="status-text">Good</span>
+                                <span class="status-label" data-translate="data-storage">Data Storage</span>
+                                <span class="status-text" data-translate="good">Good</span>
                             </div>
                             
                             <div class="status-item">
-                                <span class="status-label">Backup Systems</span>
-                                <span class="status-text">Good</span>
+                                <span class="status-label" data-translate="backup-systems">Backup Systems</span>
+                                <span class="status-text" data-translate="good">Good</span>
                             </div>
                         </div>
                     </div>
@@ -1510,34 +1569,109 @@
         <!-- Notification Dropdown -->
         <div id="notification-dropdown" class="notification-dropdown">
             <div class="notification-header">
-                <h3>Squad Alerts</h3>
+                <h3 data-translate="squad-alerts">Squad Alerts</h3>
                 <button class="close-notifications" onclick="toggleNotifications()">×</button>
             </div>
             <div class="notification-list">
                 <div class="notification-item urgent">
                     <div class="notification-indicator urgent"></div>
                     <div class="notification-content">
-                        <h4>Equipment Check Required</h4>
-                        <p>Karlsson's body armor needs inspection before next mission</p>
-                        <span class="notification-time">2 minutes ago</span>
+                        <h4 data-translate="equipment-check">Equipment Check Required</h4>
+                        <p data-translate="karlsson-armor">Karlsson's body armor needs inspection before next mission</p>
+                        <span class="notification-time" data-translate="2-minutes-ago">2 minutes ago</span>
                     </div>
                 </div>
                 
                 <div class="notification-item warning">
                     <div class="notification-indicator warning"></div>
                     <div class="notification-content">
-                        <h4>Low Hydration Alert</h4>
-                        <p>Lindgren's hydration levels below recommended threshold</p>
-                        <span class="notification-time">15 minutes ago</span>
+                        <h4 data-translate="low-hydration">Low Hydration Alert</h4>
+                        <p data-translate="lindgren-hydration">Lindgren's hydration levels below recommended threshold</p>
+                        <span class="notification-time" data-translate="15-minutes-ago">15 minutes ago</span>
                     </div>
                 </div>
                 
                 <div class="notification-item info">
                     <div class="notification-indicator info"></div>
                     <div class="notification-content">
-                        <h4>Mission Briefing Available</h4>
-                        <p>Operation Northwind briefing documents are ready for review</p>
-                        <span class="notification-time">1 hour ago</span>
+                        <h4 data-translate="mission-briefing-available">Mission Briefing Available</h4>
+                        <p data-translate="northwind-briefing">Operation Northwind briefing documents are ready for review</p>
+                        <span class="notification-time" data-translate="1-hour-ago">1 hour ago</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Edit Profile Page -->
+        <div id="edit-profile" class="page">
+            <div class="page-header">
+                <div class="user-info">
+                    <h2 data-translate="profile-title">Profile</h2>
+                    <p class="subtitle" data-translate="profile-subtitle">Update your personal information and preferences</p>
+                </div>
+                <div class="header-actions">
+                    <div class="notification-bell" onclick="toggleNotifications()">
+                        <svg class="bell-icon" width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 22C13.1 22 14 21.1 14 20H10C10 21.1 10.9 22 12 22ZM18 16V11C18 7.93 16.36 5.36 13.5 4.68V4C13.5 3.17 12.83 2.5 12 2.5S10.5 3.17 10.5 4V4.68C7.63 5.36 6 7.92 6 11V16L4 18V19H20V18L18 16Z"/>
+                        </svg>
+                        <span class="notification-badge">3</span>
+                    </div>
+                    <div class="user-avatar" onclick="toggleProfileDropdown()">
+                        <span>JS</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="edit-profile-content">
+                <div class="profile-form-container">
+                    <div class="form-row">
+                        <div class="profile-form-section">
+                            <h3 data-translate="personal-info">Personal Information</h3>
+                            <div class="form-group">
+                                <label for="edit-name" data-translate="full-name">Full Name</label>
+                                <input type="text" id="edit-name" value="Jesper Svensson" class="form-input">
+                            </div>
+                            <div class="form-group">
+                                <label for="edit-rank" data-translate="rank">Rank</label>
+                                <select id="edit-rank" class="form-select">
+                                    <option value="Sergeant" selected data-translate="sergeant">Sergeant</option>
+                                    <option value="Corporal" data-translate="corporal">Corporal</option>
+                                    <option value="Private" data-translate="private">Private</option>
+                                    <option value="Lieutenant" data-translate="lieutenant">Lieutenant</option>
+                                    <option value="Captain" data-translate="captain">Captain</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="edit-role" data-translate="role">Role</label>
+                                <input type="text" id="edit-role" value="Squad Leader" class="form-input" data-translate="squad-leader">
+                            </div>
+                            <div class="form-group">
+                                <label for="edit-id" data-translate="id-number">ID Number</label>
+                                <input type="text" id="edit-id" value="SGT-2025-001" class="form-input">
+                            </div>
+                        </div>
+                        
+                        <div class="profile-form-section">
+                            <h3 data-translate="contact-info">Contact Information</h3>
+                            <div class="form-group">
+                                <label for="edit-email" data-translate="email">Email</label>
+                                <input type="email" id="edit-email" value="j.svensson@military.mil" class="form-input">
+                            </div>
+                            <div class="form-group">
+                                <label for="edit-phone" data-translate="phone">Phone</label>
+                                <input type="tel" id="edit-phone" value="+46 70 123 4567" class="form-input">
+                            </div>
+                            <div class="form-group">
+                                <label for="edit-unit" data-translate="unit">Unit</label>
+                                <input type="text" id="edit-unit" value="Alpha Squad" class="form-input" data-translate="alpha-squad">
+                            </div>
+                        </div>
+                    </div>
+                    
+                    
+                    <div class="profile-form-actions">
+                        <button class="form-btn primary" onclick="saveProfile()" data-translate="save-changes">Save Changes</button>
+                        <button class="form-btn secondary" onclick="showDashboard()" data-translate="cancel">Cancel</button>
                     </div>
                 </div>
             </div>
@@ -1551,31 +1685,31 @@
                 </div>
                 <div class="profile-info">
                     <h3>Jesper Svensson</h3>
-                    <p>Sergeant</p>
+                    <p data-translate="sergeant">Sergeant</p>
                 </div>
             </div>
             
             <div class="profile-menu">
                 <button class="profile-menu-item" onclick="showProfileSection('personal')">
-                    <span class="menu-text">Personal Information</span>
+                    <span class="menu-text" data-translate="personal-info">Personal Information</span>
                 </button>
                 <button class="profile-menu-item" onclick="showProfileSection('preferences')">
-                    <span class="menu-text">Preferences</span>
+                    <span class="menu-text" data-translate="preferences">Preferences</span>
                 </button>
                 <button class="profile-menu-item" onclick="showProfileSection('security')">
-                    <span class="menu-text">Security & Privacy</span>
+                    <span class="menu-text" data-translate="security">Security & Privacy</span>
                 </button>
                 <button class="profile-menu-item" onclick="showProfileSection('notifications')">
-                    <span class="menu-text">Notifications</span>
+                    <span class="menu-text" data-translate="notifications">Notifications</span>
                 </button>
                 <button class="profile-menu-item" onclick="showProfileSection('account')">
-                    <span class="menu-text">Account Settings</span>
+                    <span class="menu-text" data-translate="account-settings">Account Settings</span>
                 </button>
             </div>
             
             <div class="profile-actions">
-                <button class="profile-action-btn primary">Edit Profile</button>
-                <button class="profile-action-btn secondary" onclick="logout()">Sign Out</button>
+                <button class="profile-action-btn primary" onclick="showEditProfile()" data-translate="edit-profile">Edit Profile</button>
+                <button class="profile-action-btn secondary" onclick="logout()" data-translate="sign-out">Sign Out</button>
             </div>
         </div>
     </div>
